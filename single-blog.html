@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bagian single blog</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Impnaaa<span class="dot">.</span></a>
+
+      <input type="checkbox" id="nav-toggle" aria-hidden="true">
+      <label for="nav-toggle" class="menu-toggle" aria-label="Buka navigasi" role="button" tabindex="0">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="main-nav" aria-label="main navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="works.html" class="nav-link">Works</a>
+        <a href="blog.html" class="nav-link active">Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page article-page">
+    <a class="backlink" href="blog.html">← Kembali ke Blog</a>
+    <article class="article">
+      <h1>Meningkatkan Konsistensi Desain dengan Sistem warna</h1>
+      <p class="meta">Ditulis oleh Vina — 20 Okt 2025</p>
+
+      <figure class="feature-image">
+        <img src="asset/blog 1.jpg" alt="Contoh desain web">
+      </figure>
+
+      <section class="article-body">
+        <h2>1. Tentukan Palet Warna Utama</h2>
+        <p>Pilih 2–3 warna utama yang mewakili brand atau tema desain.Gunakan warna ini untuk elemen penting seperti header, CTA, dan highlight.</p>
+
+        <h2>2. Tambahkan Warna Sekunder & Netral</h2>
+        <p>Warna sekunder digunakan untuk aksen, ilustrasi, atau komponen minor.Warna netral (abu, krem, putih) memberi ruang “bernapas” dan menyeimbangkan desain.</p>
+
+        <h2>3. Gunakan Variasi Warna yang Konsisten</h2>
+        <p>Terapkan satu skema warna untuk teks, background, dan tombol.Buat aturan seperti: Primary = #HEX, Secondary = #HEX, Accent = #HEX.</p>
+
+        <h2>4. Perhatikan Kontras dan Aksesibilitas</h2>
+        <p>Pastikan teks selalu terbaca terhadap background.Gunakan tools seperti contrast checker untuk memastikan aksesibilitas.</p>
+
+        <h2>5. Buat Style Guide</h2>
+        <p>Dokumentasikan palet warna, kode HEX/RGB, dan penggunaan warna untuk setiap komponen.Ini memudahkan tim lain untuk menjaga konsistensi di seluruh halaman atau aplikasi.</p>
+      </section>
+    </article>
+  </main>
+
+   <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="socials">
+        <a href="#" class="s" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/impnaaa_?igsh=MWR5cnZ2OXR2eDJpZg==" class="s" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="s" aria-label="X / Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="s" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+      <small>© 2025 Impnaaa — All rights reserved</small>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function(){
+      var t = document.getElementById('nav-toggle');
+      document.querySelectorAll('.main-nav a').forEach(function(a){
+        a.addEventListener('click', function(){ if(t) t.checked = false; });
+      });
+    });
+  </script>
+</body>
+</html>
